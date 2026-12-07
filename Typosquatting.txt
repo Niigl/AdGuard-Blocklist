@@ -266,7 +266,6 @@
 ||cloudflare.cm^
 ||cloudflare.con^
 ||cloudflare.om^
-||cloudflare.net^
 ||cloudflare.org^
 ||akamAI.cm^
 ||akamai.cm^
